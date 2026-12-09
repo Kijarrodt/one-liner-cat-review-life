@@ -29,7 +29,7 @@ def main():
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8") as f:
         f.write(ENTRY + "\n")
-    # The grader collects outputs as another user: leave the file readable.
+    # The grader collects outputs as another user, so the file must stay readable.
     os.chmod(path, 0o644)
     print(ENTRY)
 
